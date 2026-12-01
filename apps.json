@@ -42,10 +42,10 @@
     "size": 45879
   },
     {
-      "name": "JOO FLIX",
-      "version": "2",
-      "pkg": "com.jooflix",
-      "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JOO-FLIX-v16-signed.apk",
-      "size": 53629975
+      "name": "JOO FLIX WEGOO",
+      "version": "1",
+      "pkg": "com.jooflix.wegoo",
+      "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JOO-FLIX-WEGOO-android7.apk",
+      "size": 16964347
     }
 ]
