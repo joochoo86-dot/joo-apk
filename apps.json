@@ -35,7 +35,7 @@
     "size": 30923608
   },
   {
-    "name": "JooFlix",
+    "name": "JooNFlix",
     "version": "1.0",
     "pkg": "com.joo.flix",
     "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/joo-flix-signed.apk",
@@ -45,7 +45,7 @@
       "name": "JOO FLIX",
       "version": "2",
       "pkg": "com.jooflix",
-      "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/joo-flix-signed.apk",
+      "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JOO-FLIX-v16-signed.apk",
       "size": 53629975
     }
 ]
