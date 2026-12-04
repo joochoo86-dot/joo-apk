@@ -10,8 +10,8 @@
     "name": "Joomate Green",
     "version": "5.3.3",
     "pkg": "ar.xenonreb.tv",
-    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joomate_Green_Proton.apk",
-    "size": 49503762
+    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joomate_Green_v2_https.apk",
+    "size": 49503738
   },
   {
     "name": "jooNet-diag",
@@ -41,11 +41,11 @@
     "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/joo-flix-signed.apk",
     "size": 45879
   },
-    {
-      "name": "JOO FLIX WEGOO",
-      "version": "1.6.8",
-      "pkg": "com.jooflix.wegoo",
-      "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/jooflix-wegoo-1.6.8.apk",
-      "size": 16964347
-    }
+  {
+    "name": "JOO FLIX WEGOO",
+    "version": "1.6.8",
+    "pkg": "com.jooflix.wegoo",
+    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/jooflix-wegoo-1.6.8.apk",
+    "size": 16964347
+  }
 ]
