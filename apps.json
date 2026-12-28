@@ -55,4 +55,15 @@
       "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_v3.6.4_WEGOO_Android7.0_armv7.apk",
       "size": 31842629
   }
+  {
+  "name": "Joo+",
+  "package": "com.ultratv.tv.nativeapp",
+  "versionName": "3.6.13",
+  "versionCode": 30613,
+  "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_v3.6.13_wegoo_armv7.apk",
+  "size": 39729146,
+  "sha256": "c0c13273f4873a25a89aaa329660d2b377d3581097186628ee13233dfa079730",
+  "minSdk": 24,
+  "abi": "armeabi-v7a"
+  }
 ]
