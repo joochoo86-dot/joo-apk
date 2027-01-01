@@ -1,10 +1,10 @@
 [
   {
     "name": "JOO TV PLUS",
-    "version": "14",
+    "version": "1.27",
     "pkg": "iptv.rtx.youtivj",
-    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JOO_TV_PLUS_v19_red_nodock.apk",
-    "size": 51820617
+    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JOO_TV_PLUS_v1.27_red_nodock.apk",
+    "size": 51676925
   },
   {
     "name": "Joomate Green",
@@ -27,7 +27,6 @@
     "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JooChoo_V1.0_blue.1.apk",
     "size": 12706758
   },
-  
   {
     "name": "JooNFlix",
     "version": "1.0",
@@ -43,12 +42,10 @@
     "size": 16964347
   },
   {
-      "name": "Joo+",
-      "version": "3.6.4",
-      "pkg": "com.ultratv.tv.nativeapp",
-      "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_v3.6.4_WEGOO_Android7.0_armv7.apk",
-      "size": 31842629
-  },
-  
-  
+    "name": "Joo+",
+    "version": "3.6.4",
+    "pkg": "com.ultratv.tv.nativeapp",
+    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_v3.6.4_WEGOO_Android7.0_armv7.apk",
+    "size": 31842629
+  }
 ]
