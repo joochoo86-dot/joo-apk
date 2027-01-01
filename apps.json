@@ -27,13 +27,7 @@
     "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JooChoo_V1.0_blue.1.apk",
     "size": 12706758
   },
-  {
-    "name": "Joo+",
-    "version": "3.6.0",
-    "pkg": "com.ultratv.tv.nativeapp",
-    "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_3.6.0_WEGOO_Android7.0_v4.apk",
-    "size": 30923608
-  },
+  
   {
     "name": "JooNFlix",
     "version": "1.0",
@@ -55,26 +49,6 @@
       "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_v3.6.4_WEGOO_Android7.0_armv7.apk",
       "size": 31842629
   },
-  {
-  "name": "Joo+",
-  "package": "com.ultratv.tv.nativeapp",
-  "versionName": "3.6.13",
-  "versionCode": 30613,
-  "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/Joo+_v3.6.13_wegoo_armv7.apk",
-  "size": 39729146,
-  "sha256": "c0c13273f4873a25a89aaa329660d2b377d3581097186628ee13233dfa079730",
-  "minSdk": 24,
-  "abi": "armeabi-v7a"
-  },
-  {
-  "name": "JOO TV PLUS",
-  "package": "iptv.rtx.youtivj",
-  "versionName": "1.22",
-  "versionCode": 40,
-  "url": "https://github.com/joochoo86-dot/joo-apk/releases/download/V1/JOO_TV_PLUS_v22_red_nodock_WARP_armv7.apk",
-  "size": 73484102,
-  "sha256": "cd617cb68f29da7e2a642f89d7c69f4015916c4ab2697a7351d28c1ff1e65f59",
-  "minSdk": 24,
-  "abi": "armeabi-v7a"
-  }
+  
+  
 ]
